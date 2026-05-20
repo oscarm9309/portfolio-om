@@ -3,22 +3,24 @@
   "title": "Desarrollador Full Stack",
   "email": "oscar.meloo19@gmail.com",
   "location": "Colombia",
-  "about": "Desarrollador Full Stack con 3-5 años de experiencia en el desarrollo de aplicaciones web y soluciones tecnológicas. Enfocado en crear experiencias de usuario óptimas y código mantenible.",
+  "about": "Ingeniero de Sistemas con experiencia en desarrollo de software full-stack, trabajando tanto en frontend como en backend en entornos empresariales. Cuento con experiencia desarrollando\naplicaciones en .NET Framework y .NET Core, construcción de\ninterfaces con HTML5, CSS y JavaScript, y conocimientos\nintroductorios en React para el desarrollo de aplicaciones web\nmodernas. Manejo bases de datos SQL Server y Oracle, así como la\nimplementación de APIs RESTful con .NET y mecanismos de\nautenticación como JWT.\nHe trabajado en procesos de despliegue utilizando prácticas de\nDevOps, integrando pipelines de CI/CD, configuración de\ncontenedores con Docker y despliegues en OpenShift. Me\nconsidero una persona autodidacta, con alta capacidad de\naprendizaje continuo, buen nivel de comunicación para el trabajo en\nequipo y sólido razonamiento lógico para la solución de problemas.\nInicié mi trayectoria en áreas operativas, identificando necesidades\nde negocio y definiendo requerimientos para equipos técnicos, para\nluego hacer la transición al área de desarrollo, aplicando este\nconocimiento en proyectos de planificación, mantenimiento y\nreingeniería de procesos.",
   "university": "Universidad Cooperativa de Colombia",
-  "experience": "3-5 años",
-  "currentRole": "Desarrollador Full Stack en empresa establecida",
+  "experience": "2023 - Actualidad",
+  "currentRole": "Desarrollador de Software Full Stack en Sistemas y Computadores S.A",
   "resumeUrl": "/files/HV - OSCAR MELO.pdf",
+  "techStack": ["C#", ".NET Framework", ".NET Core", "HTML5", "CSS3", "JavaScript", "React (introductorio)", "SQL Server", "Oracle", "APIs RESTful", "JWT", "microservicios"],
+  "tools": ["Visual Studio", "Visual Studio Code", "Git", "Azure DevOps (CI/CD)", "Docker", "OpenShift", "SQL Server Management Studio", "Oracle SQL Developer", "Postman", "Swagger"],
   "skills": {
-    "languages": ["JavaScript", "TypeScript", "C#", ".NET"],
-    "frontend": ["React", "Next.js", "HTML5", "CSS3"],
-    "backend": ["Node.js", ".NET", "ASP.NET"],
-    "databases": ["SQL Server", "PostgreSQL", "MongoDB"],
-    "cloud": ["AWS", "Docker", "CI/CD"],
-    "tools": ["Git", "VS Code", "Visual Studio"]
+    "languages": ["C#", "JavaScript", "TypeScript"],
+    "frontend": ["HTML5", "CSS3", "JavaScript", "React (introductorio)"],
+    "backend": [".NET Framework", ".NET Core", "APIs RESTful", "JWT", "microservicios"],
+    "databases": ["SQL Server", "Oracle"],
+    "cloud": ["Docker", "OpenShift", "Azure DevOps"],
+    "tools": ["Visual Studio", "Visual Studio Code", "Git", "SQL Server Management Studio", "Oracle SQL Developer", "Postman", "Swagger"]
   },
   "social": {
-    "github": "https://github.com",
-    "linkedin": "https://linkedin.com"
+    "github": "https://github.com/oscarm9309",
+    "linkedin": "https://www.linkedin.com/in/oscar-andres-melo-o-365a00344"
   },
   "stats": {
     "yearsExperience": "3+",
@@ -26,20 +28,13 @@
     "technologies": "20+",
     "happyClients": "8+"
   },
-  "experience": [
+  "experiences": [
     {
-      "company": "Empresa Actual",
-      "role": "Desarrollador Full Stack",
+      "company": "Sistemas y Computadores S.A",
+      "role": "Desarrollador de Software Full Stack",
       "period": "2023 - Actualidad",
-      "description": "Desarrollo y mantenimiento de aplicaciones web usando tecnologías modernas.",
-      "technologies": ["React", ".NET", "SQL Server", "AWS"]
-    },
-    {
-      "company": "Empresa Anterior",
-      "role": "Desarrollador Backend",
-      "period": "2021 - 2023",
-      "description": "Desarrollo de APIs REST y servicios backend escalables.",
-      "technologies": ["Node.js", "PostgreSQL", "Docker"]
+      "description": "Desarrollo de APIs RESTful utilizando .NET Core, aplicando principios de seguridad e implementación de autenticación/autorización basada en JWT.\nConstrucción de autómatas en C# orientados a la automatización de procesos operativos, reduciendo tareas manuales y minimizando errores recurrentes.\nGestión y mantenimiento de bases de datos en SQL Server y Oracle, realizando consultas, creación de objetos de base de datos y ajustes para mejorar el rendimiento.\nMigración de aplicaciones heredadas en C# Web Forms hacia una arquitectura moderna basada en React para el frontend y APIs en .NET para la capa de servicios.\nParticipación en procesos de despliegue mediante prácticas de DevOps, integrando pipelines de CI/CD para entornos de prueba y producción.\nConfiguración de aplicaciones para su ejecución en contenedores Docker y despliegue en OpenShift, contribuyendo a la estandarización y portabilidad de los servicios.",
+      "technologies": [".NET Core", "C#", "JWT", "SQL Server", "Oracle", "React", ".NET", "CI/CD", "Docker", "OpenShift"]
     }
   ],
   "projects": [
