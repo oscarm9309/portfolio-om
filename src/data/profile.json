@@ -1,0 +1,93 @@
+{
+  "name": "Oscar Andres Melo Oliveros",
+  "title": "Desarrollador Full Stack",
+  "email": "oscar.meloo19@gmail.com",
+  "location": "Colombia",
+  "about": "Desarrollador Full Stack con 3-5 años de experiencia en el desarrollo de aplicaciones web y soluciones tecnológicas. Enfocado en crear experiencias de usuario óptimas y código mantenible.",
+  "university": "Universidad Cooperativa de Colombia",
+  "experience": "3-5 años",
+  "currentRole": "Desarrollador Full Stack en empresa establecida",
+  "resumeUrl": "/files/HV - OSCAR MELO.pdf",
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "C#", ".NET"],
+    "frontend": ["React", "Next.js", "HTML5", "CSS3"],
+    "backend": ["Node.js", ".NET", "ASP.NET"],
+    "databases": ["SQL Server", "PostgreSQL", "MongoDB"],
+    "cloud": ["AWS", "Docker", "CI/CD"],
+    "tools": ["Git", "VS Code", "Visual Studio"]
+  },
+  "social": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "stats": {
+    "yearsExperience": "3+",
+    "projectsCompleted": "15+",
+    "technologies": "20+",
+    "happyClients": "8+"
+  },
+  "experience": [
+    {
+      "company": "Empresa Actual",
+      "role": "Desarrollador Full Stack",
+      "period": "2023 - Actualidad",
+      "description": "Desarrollo y mantenimiento de aplicaciones web usando tecnologías modernas.",
+      "technologies": ["React", ".NET", "SQL Server", "AWS"]
+    },
+    {
+      "company": "Empresa Anterior",
+      "role": "Desarrollador Backend",
+      "period": "2021 - 2023",
+      "description": "Desarrollo de APIs REST y servicios backend escalables.",
+      "technologies": ["Node.js", "PostgreSQL", "Docker"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Sistema de Gestión",
+      "description": "Plataforma interna para gestión de inventarios y pedidos.",
+      "technologies": [".NET", "React", "SQL Server"],
+      "link": "#"
+    },
+    {
+      "title": "Dashboard Analytics",
+      "description": "Panel de análisis de datos en tiempo real.",
+      "technologies": ["Next.js", "MongoDB", "Chart.js"],
+      "link": "#"
+    },
+    {
+      "title": "API RESTful",
+      "description": "API para integración de servicios externos.",
+      "technologies": ["Node.js", "Express", "PostgreSQL"],
+      "link": "#"
+    }
+  ],
+  "blog": [
+    {
+      "title": "Best Practices en TypeScript",
+      "description": "Tips y buenas prácticas para escribir código más seguro.",
+      "date": "2024-01-15",
+      "slug": "best-practices-typescript"
+    },
+    {
+      "title": "Introducción a Astro",
+      "description": "Por qué Astro es el framework perfecto para tu portfolio.",
+      "date": "2024-02-20",
+      "slug": "introduccion-astro"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Juan Pérez",
+      "role": "Tech Lead",
+      "company": "Empresa Tech",
+      "quote": "Oscar es un profesional comprometido y всегда buscando aprender nuevas tecnologías."
+    },
+    {
+      "name": "María García",
+      "role": "Project Manager",
+      "company": "Startup Digital",
+      "quote": "Excelente trabajo en equipo. Siempre entrega código de calidad."
+    }
+  ]
+}
